@@ -13,7 +13,7 @@ Independent software studio building Shadowfetch Linux, desktop tools, and apps 
 ## Start here
 
 - **[Shadowfetch Linux](https://github.com/ShadowfetchStudio/shadowfetch-linux)** — a Debian-based KDE Plasma distribution with tools for AI agents, creative work, and local computing. [Releases & release notes](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases/latest).
-- **[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** — a Linux and macOS desktop coding agent that brings subscription-based coding tools, OpenRouter, and local GGUF models into one interface. [shadowcode.org](https://shadowcode.org) · [Downloads](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest).
+- **[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** — a Windows, macOS and Linux desktop coding agent that brings subscription-based coding tools, OpenRouter, and local GGUF models into one interface. [shadowcode.org](https://shadowcode.org) · [Downloads](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest).
 - **[AI People Wiki](https://aipeoplewiki.com)** — who's building AI, where they work, and what they work on.
 - **[Apple apps](https://www.shadowfetch.com)** — explore the studio's iPhone, iPad, and Mac catalog, with product information and support links.
 
