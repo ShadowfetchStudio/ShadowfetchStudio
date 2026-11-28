@@ -6,7 +6,7 @@
 
 Independent software studio building Shadowfetch Linux, desktop tools, and apps for iPhone, iPad, and Mac.
 
-[Apple apps](https://www.shadowfetch.com/apps) · [Linux releases](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases) · [Browse repositories](https://github.com/ShadowfetchStudio?tab=repositories)
+[Apple apps](https://www.shadowfetch.com/apps) · [Linux](https://www.shadowfetch.com/linux) · [ShadowCode](https://www.shadowfetch.com/shadowcode) · [Open-source projects](https://www.shadowfetch.com/open-source)
 
 </div>
 
@@ -14,7 +14,7 @@ Independent software studio building Shadowfetch Linux, desktop tools, and apps 
 
 - **[Shadowfetch Linux](https://github.com/ShadowfetchStudio/shadowfetch-linux)** — a Debian-based KDE Plasma distribution with tools for AI agents, creative work, and local computing. [Releases & release notes](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases/latest).
 - **[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** — a Windows, macOS and Linux desktop coding agent that brings subscription-based coding tools, OpenRouter, and local GGUF models into one interface. [Downloads](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest).
-- **[Apple apps](https://www.shadowfetch.com)** — explore the studio's iPhone, iPad, and Mac catalog, with product information and support links.
+- **[Apple apps](https://www.shadowfetch.com/apps)** — explore the studio's iPhone, iPad, and Mac catalog, with product information and support links.
 
 ## Create & work
 
