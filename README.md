@@ -6,15 +6,14 @@
 
 Independent software studio building Shadowfetch Linux, desktop tools, and apps for iPhone, iPad, and Mac.
 
-[Studio website · shadowfetchstudio.com](https://shadowfetchstudio.com) · [Linux & open source](https://www.shadowfetchlinux.org) · [Browse repositories](https://github.com/ShadowfetchStudio?tab=repositories)
+[Apple apps](https://www.shadowfetch.com/apps) · [Linux releases](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases) · [Browse repositories](https://github.com/ShadowfetchStudio?tab=repositories)
 
 </div>
 
 ## Start here
 
 - **[Shadowfetch Linux](https://github.com/ShadowfetchStudio/shadowfetch-linux)** — a Debian-based KDE Plasma distribution with tools for AI agents, creative work, and local computing. [Releases & release notes](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases/latest).
-- **[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** — a Windows, macOS and Linux desktop coding agent that brings subscription-based coding tools, OpenRouter, and local GGUF models into one interface. [shadowcode.org](https://shadowcode.org) · [Downloads](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest).
-- **[AI People Wiki](https://aipeoplewiki.com)** — who's building AI, where they work, and what they work on.
+- **[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** — a Windows, macOS and Linux desktop coding agent that brings subscription-based coding tools, OpenRouter, and local GGUF models into one interface. [Downloads](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest).
 - **[Apple apps](https://www.shadowfetch.com)** — explore the studio's iPhone, iPad, and Mac catalog, with product information and support links.
 
 ## Create & work
@@ -45,7 +44,8 @@ Find Linux downloads, requirements, and release notes in each game's repository.
 - [dna-engine](https://github.com/ShadowfetchStudio/dna-engine) — an offline genomics workbench for macOS.
 - [agent-news-bot](https://github.com/ShadowfetchStudio/agent-news-bot) — a local news desk for AI agents.
 - [devmemes](https://github.com/ShadowfetchStudio/devmemes) — a desktop meme generator for developers.
-- [videobot](https://github.com/ShadowfetchStudio/videobot) — a Python desktop video-download tool.
+- [videobot](https://github.com/ShadowfetchStudio/videobot) — a media research workspace for Apple silicon Macs with local transcription and excerpt review.
+- [StreamShadows](https://github.com/ShadowfetchStudio/streamshadows) — a native macOS studio for livestreaming and recording.
 - [ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat) — an AIM-style macOS group chat for your coding agents.
 - [Chestyshadows](https://github.com/ShadowfetchStudio/Chestyshadows) — a native macOS chess game.
 
@@ -61,7 +61,7 @@ Find Linux downloads, requirements, and release notes in each game's repository.
 
 For installation and usage, start with the project's README and release notes. Report reproducible bugs or propose features in that repository's Issues; use its contribution and security guidance when available. For Apple apps, use the support links on [shadowfetch.com](https://www.shadowfetch.com).
 
-**Linux & open-source contact:** [linux@shadowfetchlinux.org](mailto:linux@shadowfetchlinux.org)
+For studio inquiries, use the [Shadowfetch contact page](https://www.shadowfetch.com/contact).
 
 Like the open-source work? You can [buy me a coffee](https://www.buymeacoffee.com/shadowfetcu).
 
