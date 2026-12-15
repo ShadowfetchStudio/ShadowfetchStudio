@@ -29,21 +29,8 @@ Downloads are signed but not yet notarized. See each README's *First launch* sec
 
 **[Shadowfetch Linux](https://github.com/ShadowfetchStudio/shadowfetch-linux)** is a Debian-based KDE Plasma distribution for running AI agents in inspectable sandboxes, with creative tools and Btrfs recovery built in. [Releases and notes](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases/latest).
 
-## Linux apps
-
-| App | What it does |
-| --- | --- |
-| **[Shadow Creator Studio](https://github.com/ShadowfetchStudio/shadow-creator-studio)** | Screen, webcam and voice recording for creators |
-| **[Shadowfetch Voice Studio](https://github.com/ShadowfetchStudio/shadowfetch-voice-studio)** | Local voice cloning and speech generation on an NVIDIA GPU |
-| **[Shadow Convert](https://github.com/ShadowfetchStudio/Shadow-Convert)** | Video, audio and image conversion with FFmpeg and ImageMagick |
-| **[Shadow Batch Processor](https://github.com/ShadowfetchStudio/Shadow-Batch-Processor)** | Batch rename, convert, compress and strip metadata |
-| **[Shadow Image Studio](https://github.com/ShadowfetchStudio/Shadow-Image-Studio)** | Crop, resize, rotate, adjust and export images |
-| **[Shadow Icon Factory](https://github.com/ShadowfetchStudio/Shadow-Icon-Factory)** | Icon sets for desktop, mobile and web from one image |
-| **[Shadow Mission Control](https://github.com/ShadowfetchStudio/shadow-mission-control)** | Local dashboard for CPU, GPU, disks and model servers |
-
 ## More tools
 
-- **[ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat)**: a macOS group messenger for your local coding agents.
 - **[dna-engine](https://github.com/ShadowfetchStudio/dna-engine)**: an offline genomics workbench for macOS.
 
 ## Follow the studio
