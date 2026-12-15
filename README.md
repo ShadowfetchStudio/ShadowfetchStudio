@@ -45,7 +45,6 @@ Downloads are signed but not yet notarized. See each README's *First launch* sec
 - **[ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat)**: a macOS group messenger for your local coding agents.
 - **[dna-engine](https://github.com/ShadowfetchStudio/dna-engine)**: an offline genomics workbench for macOS.
 - **[videobot](https://github.com/ShadowfetchStudio/videobot)**: a media research workspace with local transcription for Apple silicon Macs.
-- **[agent-news-bot](https://github.com/ShadowfetchStudio/agent-news-bot)**: a local news desk for macOS and Linux, and the predecessor of WireShadows.
 
 ## Follow the studio
 
