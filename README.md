@@ -2,7 +2,7 @@
 
 # Shadowfetch Studio
 
-**Linux. AI tools. Creative software. Games.**
+**Linux. AI tools. Creative software.**
 
 Independent software studio building Shadowfetch Linux, desktop tools, and apps for iPhone, iPad, and Mac.
 
@@ -26,18 +26,6 @@ Independent software studio building Shadowfetch Linux, desktop tools, and apps 
 - **[Shadow Icon Factory](https://github.com/ShadowfetchStudio/Shadow-Icon-Factory)** — icon sets for desktop, mobile, and web from one source image.
 - **[Shadow Mission Control](https://github.com/ShadowfetchStudio/shadow-mission-control)** — a local dashboard for system resources and model servers.
 
-## Play & explore
-
-**Board games:** [Chess 3D](https://github.com/ShadowfetchStudio/shadow-chess-3d) · [Checkers](https://github.com/ShadowfetchStudio/shadow-checkers)
-
-**Arcade & table games:** [Pool](https://github.com/ShadowfetchStudio/shadowfetch-pool) · [Darts](https://github.com/ShadowfetchStudio/shadowfetch-darts) · [Bowling](https://github.com/ShadowfetchStudio/shadowfetch-bowling) · [Air Hockey](https://github.com/ShadowfetchStudio/shadowfetch-air-hockey) · [Pinball](https://github.com/ShadowfetchStudio/shadowfetch-pinball) · [Skee-Ball](https://github.com/ShadowfetchStudio/shadowfetch-skeeball)
-
-**Card & casino games:** [Blackjack](https://github.com/ShadowfetchStudio/shadowfetch-blackjack) · [Roulette](https://github.com/ShadowfetchStudio/shadowfetch-roulette) — fictional chips and money only.
-
-**Living simulations:** [Shadow Ant Farm](https://github.com/ShadowfetchStudio/shadow-ant-farm) · [Shadow Worm Farm](https://github.com/ShadowfetchStudio/shadow-worm-farm)
-
-Find Linux downloads, requirements, and release notes in each game's repository.
-
 <details>
 <summary><strong>More from the studio</strong></summary>
 
@@ -47,7 +35,6 @@ Find Linux downloads, requirements, and release notes in each game's repository.
 - [videobot](https://github.com/ShadowfetchStudio/videobot) — a media research workspace for Apple silicon Macs with local transcription and excerpt review.
 - [StreamShadows](https://github.com/ShadowfetchStudio/streamshadows) — a native macOS studio for livestreaming and recording.
 - [ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat) — an AIM-style macOS group chat for your coding agents.
-- [Chestyshadows](https://github.com/ShadowfetchStudio/Chestyshadows) — a native macOS chess game.
 
 </details>
 
