@@ -20,6 +20,7 @@ Native SwiftUI and AppKit apps for Apple silicon. Free and MIT licensed.
 | **[ClipShadows](https://github.com/ShadowfetchStudio/clipshadows)** | Timeline editor for video, sound and captions with hardware export | [Latest release](https://github.com/ShadowfetchStudio/clipshadows/releases/latest) |
 | **[SnapShadows](https://github.com/ShadowfetchStudio/snapshadows)** | Menu-bar screenshots and screen recording of a region, window or display | [Latest release](https://github.com/ShadowfetchStudio/snapshadows/releases/latest) |
 | **[WireShadows](https://github.com/ShadowfetchStudio/WireShadows)** | News reader and research workstation with attributed sources and a local library | [Latest release](https://github.com/ShadowfetchStudio/WireShadows/releases/latest) |
+| **[VideoShadows](https://github.com/ShadowfetchStudio/videoshadows)** | Find, download, clip and transcribe video into a verified local library | [Latest release](https://github.com/ShadowfetchStudio/videoshadows/releases/latest) |
 | **[VoiceShadows](https://github.com/ShadowfetchStudio/voiceshadows)** | Record a reference and generate speech locally with MLX | [Build from source](https://github.com/ShadowfetchStudio/voiceshadows#build-and-run) |
 
 Downloads are signed but not yet notarized. See each README's *First launch* section.
@@ -44,7 +45,6 @@ Downloads are signed but not yet notarized. See each README's *First launch* sec
 
 - **[ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat)**: a macOS group messenger for your local coding agents.
 - **[dna-engine](https://github.com/ShadowfetchStudio/dna-engine)**: an offline genomics workbench for macOS.
-- **[videobot](https://github.com/ShadowfetchStudio/videobot)**: a media research workspace with local transcription for Apple silicon Macs.
 
 ## Follow the studio
 
