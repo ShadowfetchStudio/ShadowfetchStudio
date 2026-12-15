@@ -2,41 +2,50 @@
 
 # Shadowfetch Studio
 
-**Linux. AI tools. Creative software.**
+**Native Mac apps. Linux. Local-first creative and AI tools.**
 
-Independent software studio building Shadowfetch Linux, desktop tools, and apps for iPhone, iPad, and Mac.
+An independent, open-source software studio. Everything here runs on your own machine: no accounts, no telemetry, no subscriptions.
 
-[Apple apps](https://www.shadowfetch.com/apps) · [Linux](https://www.shadowfetch.com/linux) · [ShadowCode](https://www.shadowfetch.com/shadowcode) · [Open-source projects](https://www.shadowfetch.com/open-source)
+[Website](https://www.shadowfetch.com) · [Apple apps](https://www.shadowfetch.com/apps) · [Linux](https://www.shadowfetch.com/linux) · [Open-source projects](https://www.shadowfetch.com/open-source)
 
 </div>
 
-## Start here
+## Mac apps: the Shadow series
 
-- **[Shadowfetch Linux](https://github.com/ShadowfetchStudio/shadowfetch-linux)** — a Debian-based KDE Plasma distribution with tools for AI agents, creative work, and local computing. [Releases & release notes](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases/latest).
-- **[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** — a Windows, macOS and Linux desktop coding agent that brings subscription-based coding tools, OpenRouter, and local GGUF models into one interface. [Downloads](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest).
-- **[Apple apps](https://www.shadowfetch.com/apps)** — explore the studio's iPhone, iPad, and Mac catalog, with product information and support links.
+Native SwiftUI and AppKit apps for Apple silicon. Free and MIT licensed.
 
-## Create & work
+| App | What it does | Download |
+| --- | --- | --- |
+| **[StreamShadows](https://github.com/ShadowfetchStudio/streamshadows)** | Livestream and record to YouTube, Twitch and X with scenes, camera picture-in-picture and an audio mixer | [Latest release](https://github.com/ShadowfetchStudio/streamshadows/releases/latest) |
+| **[ClipShadows](https://github.com/ShadowfetchStudio/clipshadows)** | Timeline editor for video, sound and captions with hardware export | [Latest release](https://github.com/ShadowfetchStudio/clipshadows/releases/latest) |
+| **[SnapShadows](https://github.com/ShadowfetchStudio/snapshadows)** | Menu-bar screenshots and screen recording of a region, window or display | [Latest release](https://github.com/ShadowfetchStudio/snapshadows/releases/latest) |
+| **[WireShadows](https://github.com/ShadowfetchStudio/WireShadows)** | News reader and research workstation with attributed sources and a local library | [Latest release](https://github.com/ShadowfetchStudio/WireShadows/releases/latest) |
+| **[VoiceShadows](https://github.com/ShadowfetchStudio/voiceshadows)** | Record a reference and generate speech locally with MLX | [Build from source](https://github.com/ShadowfetchStudio/voiceshadows#build-and-run) |
 
-- **[Shadow Creator Studio](https://github.com/ShadowfetchStudio/shadow-creator-studio)** — screen, webcam, and voice recording for Linux creators.
-- **[Shadowfetch Voice Studio](https://github.com/ShadowfetchStudio/shadowfetch-voice-studio)** — local voice cloning and speech generation on an NVIDIA GPU.
-- **[Shadow Convert](https://github.com/ShadowfetchStudio/Shadow-Convert)** — local video, audio, and image conversion with FFmpeg and ImageMagick.
-- **[Shadow Batch Processor](https://github.com/ShadowfetchStudio/Shadow-Batch-Processor)** — batch renaming, conversion, compression, and metadata removal.
-- **[Shadow Image Studio](https://github.com/ShadowfetchStudio/Shadow-Image-Studio)** — crop, resize, rotate, adjust, and export images.
-- **[Shadow Icon Factory](https://github.com/ShadowfetchStudio/Shadow-Icon-Factory)** — icon sets for desktop, mobile, and web from one source image.
-- **[Shadow Mission Control](https://github.com/ShadowfetchStudio/shadow-mission-control)** — a local dashboard for system resources and model servers.
+Downloads are signed but not yet notarized. See each README's *First launch* section.
 
-<details>
-<summary><strong>More from the studio</strong></summary>
+## Shadowfetch Linux
 
-- [dna-engine](https://github.com/ShadowfetchStudio/dna-engine) — an offline genomics workbench for macOS.
-- [agent-news-bot](https://github.com/ShadowfetchStudio/agent-news-bot) — a local news desk for AI agents.
-- [devmemes](https://github.com/ShadowfetchStudio/devmemes) — a desktop meme generator for developers.
-- [videobot](https://github.com/ShadowfetchStudio/videobot) — a media research workspace for Apple silicon Macs with local transcription and excerpt review.
-- [StreamShadows](https://github.com/ShadowfetchStudio/streamshadows) — a native macOS studio for livestreaming and recording.
-- [ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat) — an AIM-style macOS group chat for your coding agents.
+**[Shadowfetch Linux](https://github.com/ShadowfetchStudio/shadowfetch-linux)** is a Debian-based KDE Plasma distribution for running AI agents in inspectable sandboxes, with creative tools and Btrfs recovery built in. [Releases and notes](https://github.com/ShadowfetchStudio/shadowfetch-linux/releases/latest).
 
-</details>
+## Linux apps
+
+| App | What it does |
+| --- | --- |
+| **[Shadow Creator Studio](https://github.com/ShadowfetchStudio/shadow-creator-studio)** | Screen, webcam and voice recording for creators |
+| **[Shadowfetch Voice Studio](https://github.com/ShadowfetchStudio/shadowfetch-voice-studio)** | Local voice cloning and speech generation on an NVIDIA GPU |
+| **[Shadow Convert](https://github.com/ShadowfetchStudio/Shadow-Convert)** | Video, audio and image conversion with FFmpeg and ImageMagick |
+| **[Shadow Batch Processor](https://github.com/ShadowfetchStudio/Shadow-Batch-Processor)** | Batch rename, convert, compress and strip metadata |
+| **[Shadow Image Studio](https://github.com/ShadowfetchStudio/Shadow-Image-Studio)** | Crop, resize, rotate, adjust and export images |
+| **[Shadow Icon Factory](https://github.com/ShadowfetchStudio/Shadow-Icon-Factory)** | Icon sets for desktop, mobile and web from one image |
+| **[Shadow Mission Control](https://github.com/ShadowfetchStudio/shadow-mission-control)** | Local dashboard for CPU, GPU, disks and model servers |
+
+## More tools
+
+- **[ShadowChat](https://github.com/ShadowfetchStudio/ShadowChat)**: a macOS group messenger for your local coding agents.
+- **[dna-engine](https://github.com/ShadowfetchStudio/dna-engine)**: an offline genomics workbench for macOS.
+- **[videobot](https://github.com/ShadowfetchStudio/videobot)**: a media research workspace with local transcription for Apple silicon Macs.
+- **[agent-news-bot](https://github.com/ShadowfetchStudio/agent-news-bot)**: a local news desk for macOS and Linux, and the predecessor of WireShadows.
 
 ## Follow the studio
 
