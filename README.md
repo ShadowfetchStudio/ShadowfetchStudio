@@ -43,7 +43,7 @@ Downloads are signed but not yet notarized, so macOS may ask you to approve the 
 
 ## Follow the studio
 
-[TikTok](https://www.tiktok.com/@shadowfetchstudio) · [Instagram](https://www.instagram.com/shadowfetchstudio/) · [Threads](https://www.threads.com/@shadowfetchstudio) · [Facebook](https://www.facebook.com/shadowfetchstudio) · [Bluesky](https://bsky.app/profile/shadowfetchstudio.bsky.social) · [X / Twitter](https://x.com/Shadowfetch)
+[YouTube](https://www.youtube.com/@shadowfetchtv) · [TikTok](https://www.tiktok.com/@shadowfetchstudio) · [Instagram](https://www.instagram.com/shadowfetchstudio/) · [Threads](https://www.threads.com/@shadowfetchstudio) · [Facebook](https://www.facebook.com/shadowfetchstudio) · [Bluesky](https://bsky.app/profile/shadowfetchstudio.bsky.social) · [X / Twitter](https://x.com/Shadowfetch)
 
 ## Support & contributions
 
