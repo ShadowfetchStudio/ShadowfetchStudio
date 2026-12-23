@@ -4,15 +4,21 @@
 
 **Native Mac apps. Linux. Local-first creative and AI tools.**
 
-An independent, open-source software studio. Everything here runs on your own machine: no accounts, no telemetry, no subscriptions.
+An independent, open-source software studio. The tools here are built to run on your own machine.
 
-[Website](https://www.shadowfetch.com) · [Apple apps](https://www.shadowfetch.com/apps) · [Linux](https://www.shadowfetch.com/linux) · [Open-source projects](https://www.shadowfetch.com/open-source)
+[Website](https://www.shadowfetch.com) · [Apple apps](https://www.shadowfetch.com/apps) · [Linux](https://www.shadowfetch.com/linux) · [Downloads](https://www.shadowfetch.com/downloads)
 
 </div>
 
+## ShadowCode
+
+**[ShadowCode](https://github.com/ShadowfetchStudio/ShadowCode)** is a native Mac workspace where independent AI agents work together in rooms on your project. They can share one local model that runs on your Mac, and they ask before they change a file. Apache 2.0.
+
+[Download for Mac](https://github.com/ShadowfetchStudio/ShadowCode/releases/latest) · [Install guide](https://github.com/ShadowfetchStudio/ShadowCode#install-on-a-mac) · [shadowcode.org](https://shadowcode.org)
+
 ## Mac apps: the Shadow series
 
-Native SwiftUI and AppKit apps for Apple silicon. Free and MIT licensed.
+Native apps for Apple silicon. Free and MIT licensed, with no accounts, telemetry or subscriptions.
 
 | App | What it does | Download |
 | --- | --- | --- |
@@ -20,10 +26,12 @@ Native SwiftUI and AppKit apps for Apple silicon. Free and MIT licensed.
 | **[ClipShadows](https://github.com/ShadowfetchStudio/clipshadows)** | Timeline editor for video, sound and captions with hardware export | [Latest release](https://github.com/ShadowfetchStudio/clipshadows/releases/latest) |
 | **[SnapShadows](https://github.com/ShadowfetchStudio/snapshadows)** | Menu-bar screenshots and screen recording of a region, window or display | [Latest release](https://github.com/ShadowfetchStudio/snapshadows/releases/latest) |
 | **[WireShadows](https://github.com/ShadowfetchStudio/WireShadows)** | News reader and research workstation with attributed sources and a local library | [Latest release](https://github.com/ShadowfetchStudio/WireShadows/releases/latest) |
-| **[VideoShadows](https://github.com/ShadowfetchStudio/videoshadows)** | Find, download, clip and transcribe video into a verified local library | [Latest release](https://github.com/ShadowfetchStudio/videoshadows/releases/latest) |
-| **[VoiceShadows](https://github.com/ShadowfetchStudio/voiceshadows)** | Record a reference and generate speech locally with MLX | [Build from source](https://github.com/ShadowfetchStudio/voiceshadows#build-and-run) |
+| **[VideoShadows](https://github.com/ShadowfetchStudio/videoshadows)** | Find, download, clip and transcribe video into a verified local library | [Build from source](https://github.com/ShadowfetchStudio/videoshadows#build-and-install-from-source) |
+| **[VoiceShadows](https://github.com/ShadowfetchStudio/voiceshadows)** | Record a reference and generate speech locally with MLX | [Build from source](https://github.com/ShadowfetchStudio/voiceshadows#build-and-run-from-source) |
 
-Downloads are signed but not yet notarized. See each README's *First launch* section.
+Downloads are signed but not yet notarized, so macOS may ask you to approve the first launch. Each README explains how.
+
+**In development:** [Shadow Studio](https://github.com/ShadowfetchStudio/Shadowstudio) brings capture, import, news, voice, editing and streaming together in one Mac app. It is a developer preview that you build from source.
 
 ## Shadowfetch Linux
 
@@ -35,9 +43,7 @@ Downloads are signed but not yet notarized. See each README's *First launch* sec
 
 ## Follow the studio
 
-[TikTok](https://www.tiktok.com/@shadowfetchstudio) · [Instagram](https://www.instagram.com/shadowfetchstudio/) · [Threads](https://www.threads.com/@shadowfetchstudio) · [Facebook](https://www.facebook.com/shadowfetchstudio) · [X / Twitter](https://x.com/Shadowfetch)
-
-**@shadowfetchstudio** on TikTok, Instagram, Threads, and Facebook. **@Shadowfetch** on X / Twitter.
+[TikTok](https://www.tiktok.com/@shadowfetchstudio) · [Instagram](https://www.instagram.com/shadowfetchstudio/) · [Threads](https://www.threads.com/@shadowfetchstudio) · [Facebook](https://www.facebook.com/shadowfetchstudio) · [Bluesky](https://bsky.app/profile/shadowfetchstudio.bsky.social) · [X / Twitter](https://x.com/Shadowfetch)
 
 ## Support & contributions
 
